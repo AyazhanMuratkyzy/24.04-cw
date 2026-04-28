@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Digitalbank landing page</title>
+
+
+  <style>
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px;
+    }
+
+    .btns {
+      display: flex;
+      gap: 20px;
+    }
+
+    .burger {
+      display: none;
+    }
+
+    button {
+      width: 120px;
+      height: 30px;
+      border-radius: 50px;
+      color: white;
+      background-color: hsl(136, 64%, 51%);
+      border: none;
+    }
+
+    .first {
+      display: flex;
+      gap: 100px;
+      justify-content: center;
+      align-items: center;
+      color: hsl(233, 26%, 24%);
+    }
+
+    .right {
+      background-image: url(bg-intro-desktop.svg);
+      width: 600px;
+      background-repeat: no-repeat;
+    }
+
+    h2 {
+      color: hsl(233, 26%, 24%);
+    }
+
+    h4 {
+      color: hsl(233, 26%, 24%);
+    }
+
+    span {
+      color: hsl(233, 8%, 62%);
+    }
+
+    p {
+      color: hsl(233, 8%, 62%);
+    }
+
+    .right img {
+      width: 500px;
+    }
+
+    .second {
+      background-color: hsl(220, 16%, 96%);
+      padding: 20px;
+    }
+
+    .texts {
+      margin-left: 200px;
+    }
+
+    .boxes {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      width: 1000px;
+      height: 250px;
+      gap: 15px;
+      /* background-color: aqua; */
+      margin-left: 200px;
+      margin-top: 50px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      width: 1000px;
+      height: 300px;
+      gap: 15px;
+      /* background-color: aqua; */
+      margin-left: 200px;
+      margin-top: 50px;
+    }
+
+    .card img {
+      width: 250px;
+      border-radius: 10px;
+    }
+
+    footer {
+      background-color: hsl(233, 26%, 24%);
+      height: 200px;
+      display: flex;
+      justify-content: space-between;
+      margin-top: 100px;
+      align-items: center;
+      padding: 10px;
+    }
+
+    footer p {
+      color: white;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    nav {
+      display: flex;
+    }
+
+    @media screen and (max-width: 500px) {
+      .btns {
+        display: none;
+      }
+
+      .burger {
+        display: block;
+        width: 40px;
+        height: 40px;
+      }
+
+      .hd {
+        display: none;
+      }
+
+      .first {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+
+      .texts {
+        text-align: center;
+      }
+
+      .boxes {
+        grid-template-columns: repeat(1, 1fr);
+        width: auto;
+        height: auto;
+      }
+
+      .cards {
+        grid-template-columns: repeat(1, 1fr);
+        margin-left: none;
+        height: auto;
+        width: auto;
+
+      }
+
+      footer {
+        flex-direction: column;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="logo-dark.svg">
+    <nav>
+      <ul class="nav-link">
+        <p>Home</p>
+        <div class="link-dropdown hidden">
+          <li>home extension</li>
+          <li>home extension</li>
+          <li>home extension</li>
+          <li>home extension</li>
+          <li>home extension</li>
+        </div>
+      </ul>
+      <ul class="nav-link">
+        <p>About</p>
+        <div class="link-dropdown hidden">
+          <li>home extension</li>
+          <li>home extension</li>
+          <li>home extension</li>
+          <li>home extension</li>
+          <li>home extension</li>
+        </div>
+      </ul>
+      <ul class="nav-link">
+        <p>Contact</p>
+        <div class="link-dropdown hidden">
+          <li>home extension</li>
+          <li>home extension</li>
+          <li>home extension</li>
+          <li>home extension</li>
+          <li>home extension</li>
+        </div>
+      </ul>
+      <ul class="nav-link">
+        <p>Blog</p>
+        <div class="link-dropdown hidden">
+          <li>home extension</li>
+          <li>home extension</li>
+          <li>home extension</li>
+          <li>home extension</li>
+          <li>home extension</li>
+        </div>
+      </ul>
+      <ul class="nav-link">
+        <p>Careers</p>
+        <div class="link-dropdown hidden">
+          <li>home extension</li>
+          <li>home extension</li>
+          <li>home extension</li>
+          <li>home extension</li>
+          <li>home extension</li>
+        </div>
+      </ul>
+    </nav>
+
+    </div>
+    <button class="burger">
+      <img src="icon-hamburger.svg">
+    </button>
+    <button class="hd">Request Invite</button>
+  </header>
+
+
+
+  <div class="first">
+    <div class="left">
+      <h1>Next generation<br> digital banking</h1>
+      <p>Take your financial life online. Your Digitalbank<br> account will be a one-stop-shop
+        for spending, saving,<br> budgeting, investing, and much more.</p>
+      <button>Request Invite</button>
+    </div>
+    <div class="right">
+      <img src="image-mockups.png">
+    </div>
+  </div>
+
+  <div class="second">
+    <div class="texts">
+      <h2>Why choose Digitalbank?</h2>
+      <p>We leverage Open Banking to turn your bank account into your financial hub.<br> Control
+        your finances like never before.
+      </p>
+    </div>
+    <div class="boxes">
+      <div class="box box1">
+        <img src="icon-online.svg">
+        <h4>Online Banking</h4>
+        <p>Our modern web and mobile<br> applications allow you to keep<br> track of your finances
+          wherever<br> you are in the world.</p>
+      </div>
+      <div class="box box2">
+        <img src="icon-budgeting.svg">
+        <h4>Simple Budgeting</h4>
+        <p>See exactly where your money<br> goes each month. Receive<br> notifications when you’re
+          close to<br> hitting your limits.</p>
+      </div>
+      <div class="box box3">
+        <img src="icon-onboarding.svg">
+        <h4>Fast Onboarding</h4>
+        <p>We don’t do branches. Open your<br> account in minutes online and start<br> taking control
+          of your finances<br> right away.</p>
+      </div>
+      <div class="box box4">
+        <img src="icon-api.svg">
+        <h4>Open API</h4>
+        <p>Manage your savings, investments,<br> pension, and much more from one<br> account. Tracking
+          your money has<br> never been easier.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="third">
+    <div class="texts">
+      <h2>Latest Articles</h2>
+    </div>
+    <div class="cards">
+      <div class="card card1">
+        <img src="image-currency.jpg">
+        <span>By Claire Robinson</span>
+        <h4>Receive money in any<br> currency with no fees</h4>
+        <p>The world is getting smaller and<br> we’re becoming more mobile. So<br> why should you be
+          forced to only<br> receive money in a single …</p>
+      </div>
+      <div class="card card2">
+        <img src="image-restaurant.jpg">
+        <span> By Wilson Hutton</span>
+        <h4>Treat yourself without<br> worrying about money</h4>
+        <p>Our simple budgeting feature<br> allows you to separate out your<br> spending and set
+          realistic limits<br> each month. That means you …</p>
+      </div>
+      <div class="card card3">
+        <img src="image-plane.jpg">
+        <span>By Wilson Hutton</span>
+        <h4>Take your Digitalbank card<br> wherever you go</h4>
+        <p> We want you to enjoy your<br> travels. This is why we don’t<br> charge any fees on purchases<br>
+          while you’re abroad. We’ll even show you …</p>
+      </div>
+      <div class="card card4">
+        <img src="image-confetti.jpg">
+        <span>By Claire Robinson</span>
+        <h4>Our invite-only Beta accounts<br> are now live!</h4>
+        <p> After a lot of hard work by the<br> whole team, we’re excited to<br> launch our closed beta.
+          It’s easy<br> to request an invite through the site ...</p>
+      </div>
+
+    </div>
+  </div>
+
+
+
+  <footer>
+    <div class="logos">
+      <img src="logo-light.svg">
+      <div class="smedia">
+        <img src="icon-facebook.svg">
+        <img src="icon-youtube.svg">
+        <img src="icon-twitter.svg">
+        <img src="icon-pinterest.svg">
+        <img src="icon-instagram.svg">
+      </div>
+    </div>
+
+    <div class="about">
+      <p>About Us</p>
+      <p>Contact</p>
+      <p>Blog</p>
+    </div>
+    <div class="about2">
+      <p>Careers</p>
+      <p>Support</p>
+      <p>Privacy Policy</p>
+    </div>
+    <div class="end">
+      <button>Request Invite</button>
+      <p>© Digitalbank. All Rights Reserved</p>
+    </div>
+  </footer>
+</body>
+<script>
+  const navLinks = document.querySelectorAll(".nav-link");
+  navLinks.forEach((currentLink) => {
+    const btn = currentLink.querySelector("p");
+    btn.addEventListener("click", function () {
+      currentLink
+        .querySelector(".link-dropdown")
+        .classList.toggle("hidden");
+    });
+  });
+</script>
+
+</html>
